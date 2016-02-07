@@ -1,5 +1,9 @@
-* Nekompletna forma za unos podataka o osiguranju.
-* Nedostaje web aplikacija za unos podataka za placanje.
-
-* Ne postoji formula racunanje cene osiguranja
-* ...
+- [x] ~~Kompletna forma za narucivanje osiguranja.~~
+- [x] ~~Osnovna forma za placanje.~~
+- [ ] Validacije na formi za placanje.
+- [ ] Formula za racunanje cene osiguranja.
+- [ ] Resavanje svih null/undefined gresaka u express servisima.
+- [ ] Integration testovi za ember komponente.
+- [ ] Acceptance testovi za obe forme.
+- [ ] Testovi za express (scenariji iz specifikacije).
+- [ ] Ulepsavanje izgleda aplikacija.
