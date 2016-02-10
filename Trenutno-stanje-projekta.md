@@ -2,8 +2,9 @@
 - [x] ~~Osnovna forma za placanje.~~
 - [ ] Validacije na formi za placanje.
 - [ ] Formula za racunanje cene osiguranja.
-- [ ] Resavanje svih null/undefined gresaka u express servisima.
+- [x] ~~Resavanje svih null/undefined gresaka u express servisima.~~
 - [ ] Integration testovi za ember komponente.
 - [ ] Acceptance testovi za obe forme.
-- [ ] Testovi za express (scenariji iz specifikacije).
-- [ ] Ulepsavanje izgleda aplikacija.
+- [ ] Testovi za express (scenarija iz specifikacije).
+- [x] ~~Ulepsavanje izgleda merchant aplikacije.~~
+- [ ] Ulepsavanje izgleda aplikacije za placanje.
