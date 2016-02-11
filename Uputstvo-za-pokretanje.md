@@ -12,4 +12,4 @@ Za pokretanje ember aplikacije:
 * Uci u folder ember aplikacije.
 * Dobaviti pakete sa **npm install && bower install**
 * Aplikaciju pokrenuti sa **ember server**
-* Na _https://localhost:4200/buy-insurance_ se nalazi forma za kupovanje osiguranja
+* Na _https://localhost:4200_ se nalazi pocetna strana merchant aplikacije
