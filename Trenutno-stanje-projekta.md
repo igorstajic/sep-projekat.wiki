@@ -1,6 +1,6 @@
 - [x] ~~Kompletna forma za narucivanje osiguranja.~~
 - [x] ~~Osnovna forma za placanje.~~
-- [ ] Validacije na formi za placanje.
+- [x] ~~Validacije na formi za placanje.~~
 - [ ] Formula za racunanje cene osiguranja.
 - [x] ~~Resavanje svih null/undefined gresaka u express servisima.~~
 - [ ] Integration testovi za ember komponente.
